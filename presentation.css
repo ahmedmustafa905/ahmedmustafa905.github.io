@@ -145,3 +145,11 @@
 .portfolio-home .certificate-skills li { font-size: 12px; font-weight: 400; padding: 6px 9px; }
 @media (min-width: 1101px) { .portfolio-home .nav-links a { padding-left: 10px; padding-right: 10px; font-size: 13px; } }
 @media (max-width: 600px) { .start-links { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; } .start-links a { justify-content: space-between; gap: 8px; font-size: 12px; padding: 11px; } .portfolio-home .certificate-issuer { font-size: 24px; } }
+
+.skill-evidence { display: block; margin-top: 24px; padding-top: 16px; border-top: 1px solid #d0ded8; color: #225e54; font-size: 13px; line-height: 1.7; }
+.skill-evidence:hover { text-decoration: underline; }
+.autonomy-context { margin-top: 32px; padding: 32px; border: 1px solid #bfd5ca; border-left: 4px solid #b5905b; border-radius: 8px; background: #eef5f0; }
+.autonomy-context h3 { margin: 14px 0; font-size: 27px; font-weight: 500; }
+.autonomy-context > p:not(.section-kicker) { color: #3d5b63; line-height: 1.8; max-width: 90ch; }
+.autonomy-context .autonomy-direction { margin: 16px 0; }
+@media (max-width:600px) { .autonomy-context { padding: 24px; } }
