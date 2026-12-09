@@ -1,0 +1,58 @@
+/* December portfolio refinement: retain the navy/teal editorial identity. */
+.portfolio-home { --gold: #af8447; }
+.portfolio-home .hero { padding-top: 36px; min-height: 710px; }
+.portfolio-home .hero h1 { font-size: clamp(64px,7.5vw,98px); }
+.portfolio-home .hero-lead { font-size: 18px; line-height: 1.8; }
+.hero-support { border-left: 2px solid var(--gold); padding-left: 16px; margin-top: 22px; color: #38685d; font-size: 13px; line-height: 1.8; }
+.portfolio-home .hero-actions { margin: 26px 0; }
+.engineering-orbit { position: absolute; inset: -7%; width: 114%; height: 114%; object-fit: contain; pointer-events: none; }
+.portfolio-home .orbit { display: none; }
+.portfolio-home .hero-frame { border-radius: 140px 140px 16px 16px; overflow: hidden; transform: rotate(-2deg); }
+.portfolio-home .hero-frame img { border-radius: 128px 128px 4px 4px; }
+.portfolio-home .recognition-card h2 { font-size: 29px; }
+.portfolio-home .recognition-card { border-top: 3px solid #6a9989; }
+.portfolio-home .recognition-card:nth-child(2) { border-top-color: var(--gold); }
+.portfolio-home .recognition-card:last-child { border-top: 3px solid #6f91ab; }
+.skill-symbol { display: inline-flex; width: 50px; height: 50px; padding: 10px; margin-bottom: 22px; background: #e4f0e9; border-radius: 12px; color: #286b5e; }
+.skill-symbol svg { width: 100%; height: 100%; }
+.portfolio-home .skill-card:nth-child(2n) .skill-symbol { background: #e8eef5; color: #38617e; }
+.portfolio-home .skill-card { padding: 32px; }
+.portfolio-home .project-feature-stacked { border-radius: 16px; }
+.portfolio-home .project-small { border-radius: 12px; }
+.project-results { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; padding: 22px 0; margin-top: 24px; border-top: 1px solid #d4dfdc; border-bottom: 1px solid #d4dfdc; }
+.project-results dt { font-size: 12px; color: #526d68; }
+.project-results dd { font-size: 28px; margin: 5px 0 0; color: #194c49; font-weight: 500; }
+.portfolio-home .results-note { font-size: 12px; color: #536d67; margin: 12px 0 24px; line-height: 1.7; }
+.language-card { display: grid; grid-template-columns: 1fr auto; gap: 26px; margin-top: 28px; padding: 32px; border: 1px solid #c6d6d3; border-radius: 12px; background: #fff; }
+.language-card h3 { font-size: 26px; margin: 12px 0; font-weight: 500; }
+.language-card p { font-size: 14px; color: #536b70; }
+.ielts-overall { text-align: center; min-width: 150px; padding: 12px 20px; border-radius: 10px; background: #e6f1eb; }
+.ielts-overall > span { font-size: 48px; line-height: 1.2; color: #205d50; }
+.language-scores { display: grid; grid-template-columns: repeat(4,1fr); grid-column: 1/-1; border-top: 1px solid #dae5df; padding-top: 22px; gap: 14px; }
+.language-scores dt { color: #526d68; font-size: 13px; }
+.language-scores dd { margin: 5px 0 0; font-size: 22px; color: #173d50; }
+.publications-section { background: #edf3f5; }
+.publications-section .section-head > p:last-child { max-width: 680px; margin-top: 24px; line-height: 1.8; }
+.research-output-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.research-output { padding: 34px; background: #fff; border: 1px solid #d0dfe0; border-top: 3px solid #6c93ad; border-radius: 12px; display: flex; flex-direction: column; }
+.research-output:nth-child(2) { border-top-color: #6c9988; }
+.status-pill { align-self: flex-start; font-size: 12px; padding: 6px 11px; border-radius: 5px; background: #f4ecdf; color: #78571f; }
+.report-pill { background: #e6f1e9; color: #245c4e; }
+.output-type { font-size: 10px; letter-spacing: 1.2px; color: #567079; margin: 25px 0 12px; }
+.research-output h3 { font-size: 24px; line-height: 1.45; font-weight: 500; margin-bottom: 20px; }
+.research-output > p:not(.output-type) { font-size: 15px; line-height: 1.8; color: #4c6470; margin-bottom: 16px; }
+.research-output .authors { font-size: 13px !important; }
+.research-output .output-status-note { font-size: 12px !important; margin-top: auto; padding-top: 20px; color: #687777; }
+.output-link { display: flex; justify-content: space-between; color: #1e6255; margin-top: auto; padding-top: 24px; font-size: 14px; }
+.cv-download-panel { margin-top: 38px; border: 1px solid #b7cdc4; border-radius: 14px; background: linear-gradient(115deg,#e4f0e9,#f0f5f7); display: grid; grid-template-columns: 92px 1fr; gap: 28px; padding: 36px; }
+.document-symbol { background: #173d50; color: #d8c092; padding: 21px; border-radius: 9px; align-self: start; }
+.document-symbol svg { width: 100%; display: block; }
+.cv-download-panel h3 { font-weight: 500; font-size: 27px; margin: 12px 0; }
+.cv-download-panel p { color: #4d686c; font-size: 15px; line-height: 1.8; }
+.cv-actions, .contact-links { display: flex; flex-wrap: wrap; gap: 24px; align-items: center; margin-top: 24px; }
+.cv-actions > a:not(.btn), .contact-links a { color: #205e53; font-size: 14px; padding: 10px 0; }
+.portfolio-home .nav-cv { border: 1px solid #b8cec4; color: #205e53; }
+@media (min-width:1251px) { .portfolio-home .nav-links { gap: 1px; } .portfolio-home .nav-links a { padding-left: 9px; padding-right: 9px; font-size: 12px; } }
+@media (max-width:1250px) { .portfolio-home .menu-toggle { display: block; min-width:44px; min-height:44px; } .portfolio-home .nav-links { display: none; position: absolute; top:82px; left:0; right:0; background:var(--paper); flex-direction:column; padding:12px 22px; border-bottom:1px solid var(--line); max-height:calc(100dvh - 82px); overflow-y:auto; } .portfolio-home .nav-links.open { display:flex; } .portfolio-home .nav-links a { min-height:44px; font-size:14px; } }
+@media (max-width:900px) { .research-output-grid { grid-template-columns:1fr; } .engineering-orbit { inset:0; width:100%; height:100%; } }
+@media (max-width:600px) { .portfolio-home .hero-lead { font-size:17px; } .language-card { grid-template-columns:1fr; padding:24px; } .ielts-overall { justify-self:start; } .language-scores { grid-template-columns:repeat(2,1fr); } .research-output { padding:25px; } .research-output h3 { font-size:22px; } .cv-download-panel { grid-template-columns:1fr; padding:24px; gap:20px; } .document-symbol { width:66px; padding:15px; } .project-results { gap:10px; } .project-results dd { font-size:23px; } .portfolio-home .skill-card { padding:26px; } }

@@ -15,6 +15,7 @@
 
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="presentation.css">
+    <link rel="stylesheet" href="refinements.css">
 </head>
 
 <body class="portfolio-home">
@@ -38,8 +39,10 @@
                 <a href="#skills">Skills</a>
                 <a href="#projects">Featured Projects</a>
                 <a href="#experience">Experience</a>
-                <a href="#research">Research Interests</a>
+                <a href="#publications">Research &amp; Publications</a>
+                <a href="#research">Interests</a>
                 <a href="#certifications">Certifications</a>
+                <a class="nav-cv" href="assets/Ahmed-Mustafa-CV.pdf" download>CV ↓</a>
             </nav>
 
         </div>
@@ -51,10 +54,11 @@
                 <span class="start-label">Explore my portfolio</span>
                 <div class="start-links">
                     <a href="#about">About <span aria-hidden="true">↗</span></a>
-                    <a href="#research">Research interests <span aria-hidden="true">↗</span></a>
+                    <a href="#publications">Research &amp; publications <span aria-hidden="true">↗</span></a>
                     <a href="#projects">Featured projects <span aria-hidden="true">↗</span></a>
                     <a href="#skills">Skills &amp; expertise <span aria-hidden="true">↗</span></a>
                     <a href="#certifications">Certifications <span aria-hidden="true">↗</span></a>
+                    <a href="#cv">CV &amp; contact <span aria-hidden="true">↗</span></a>
                 </div>
             </nav>
 
@@ -70,7 +74,7 @@
                     <em>Mustafa</em>
                 </h1>
 
-               <p class="hero-lead">I develop embedded hardware and UAV systems that connect onboard vision, mission logic, navigation, and flight-control integration. My experience also includes radar-based drone detection and machine-learning classification, supported by certified coursework in AI and robotics. As Team Captain and Safety Pilot, I led Team MACH-X at TEKNOFEST 2025 in Türkiye with TÜBİTAK support.</p>
+               <p class="hero-lead">I connect embedded hardware, onboard vision, and flight-control systems to build and test UAVs. My work spans radar-based drone detection, machine learning, and a submitted manuscript on integrated sensing and communications.</p><p class="hero-support">Team Captain &amp; Safety Pilot · TEKNOFEST 2025 international finalist · TÜBİTAK-funded participation</p>
 
                 <div class="hero-actions">
 
@@ -78,9 +82,7 @@
                         View featured projects ↗
                     </a>
 
-                    <a class="btn btn-light" href="#research">
-                        Research direction
-                    </a>
+                    <a class="btn btn-light" href="assets/Ahmed-Mustafa-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
 
                 </div>
 
@@ -92,7 +94,7 @@
 
             </div>
 
-            <div class="hero-visual">
+            <div class="hero-visual"><img class="engineering-orbit" src="assets/engineering-orbit.svg" alt="" aria-hidden="true">
 
                 <div class="hero-frame">
 
@@ -115,8 +117,8 @@
         </section>
 
         <div class="recognition-grid container" aria-label="Selected experience highlights">
-<a class="recognition-card" href="projects/teknofest.html"><span class="recognition-label">INTERNATIONAL RECOGNITION</span><h2>TEKNOFEST finalist</h2><p>Rotary-wing UAV competition · Türkiye, 2025</p><span class="recognition-link">View project &amp; certificate ↗</span></a>
-<a class="recognition-card" href="projects/teknofest.html"><span class="recognition-label">FUNDED PROJECT EXPERIENCE</span><h2>TÜBİTAK support</h2><p>Scientific and Technological Research Council of Türkiye</p><span class="recognition-link">Explore the supported project ↗</span></a>
+<a class="recognition-card" href="projects/teknofest.html"><span class="recognition-label">INTERNATIONAL RECOGNITION</span><h2>5th global ranking</h2><p>Rotary-wing UAV competition · Türkiye, 2025</p><span class="recognition-link">View project &amp; certificate ↗</span></a>
+<a class="recognition-card" href="projects/teknofest.html"><span class="recognition-label">FUNDED PROJECT EXPERIENCE</span><h2>35,000 TRY</h2><p>Participation funding from TÜBİTAK, the Scientific and Technological Research Council of Türkiye</p><span class="recognition-link">Explore the supported project ↗</span></a>
 <a class="recognition-card" href="#experience"><span class="recognition-label">TECHNICAL LEADERSHIP</span><h2>8-member UAV team</h2><p>Team Captain &amp; Safety Pilot · Team MACH-X</p><span class="recognition-link">Explore my experience ↗</span></a>
 </div>
 <section class="intro-strip">
@@ -161,7 +163,7 @@
                         Sciences (PIEAS).
                     </p>
 
-                    <p>My undergraduate projects included SDR-based radar, vision-guided UAV payload delivery, EEG classification, and microcontroller-based automation. Internships at Avionics Solution and EPTECK gave me experience in UAV simulation and embedded IoT development.</p>
+                    <p>My undergraduate projects included SDR-based radar, vision-guided UAV payload delivery, EEG classification, and microcontroller-based automation. I am a co-author of a manuscript on OFDM integrated sensing and communications submitted to IEEE ICC 2026, and authored a technical report on our TEKNOFEST UAV system.</p>
 
                     <p>I currently work at Embinx on embedded hardware for energy metering and monitoring. Alongside my studies, I led Team MACH-X as Team Captain and Safety Pilot at TEKNOFEST 2025 and captained Team NIMBUS in the Design Build Fly Competition.</p>
 
@@ -199,7 +201,7 @@
 
         <div class="education">
 
-            <div class="edu-year">2022–2026</div>
+            <div class="edu-year">Sep 2022 – Jun 2026</div>
 
             <div>
 
@@ -220,79 +222,19 @@
 
             </div>
 
-            <div class="edu-index">
-                03
-            </div>
+            
 
         </div>
 
-        <div class="education">
-
-            <div class="edu-year">2020–2022</div>
-
-            <div>
-
-                <p class="section-kicker">
-                    PRE-UNIVERSITY
-                </p>
-
-                <h3>
-                    Intermediate — Pre-Engineering
-                </h3>
-
-                <p class="institution">
-                    STUDENTS' INN COLLEGE
-                </p>
-
-                <p class="muted">Studied mathematics, physics, and chemistry as preparation for undergraduate engineering.</p>
-
-            </div>
-
-            <div class="edu-index">
-                02
-            </div>
-
-        </div>
-
-        <div class="education">
-
-            <div class="edu-year">2018–2020</div>
-
-            <div>
-
-                <p class="section-kicker">
-                    SCHOOL EDUCATION
-                </p>
-
-                <h3>
-                    Matriculation — Science
-                </h3>
-
-                <p class="institution">
-                    UMMUL MADARIS MODEL SCHOOL
-                </p>
-
-                <p class="muted">Completed a science curriculum with mathematics, physics, and chemistry.</p>
-
-            </div>
-
-            <div class="edu-index">
-                01
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
+        <div class="language-card"><div><p class="section-kicker">ENGLISH LANGUAGE PROFICIENCY</p><h3>IELTS Academic</h3><p>Test date: 25 October 2026 · CEFR B2</p></div><div class="ielts-overall"><span>6.5</span><p>Overall band score</p></div><dl class="language-scores"><div><dt>Listening</dt><dd>7.0</dd></div><div><dt>Reading</dt><dd>7.5</dd></div><div><dt>Writing</dt><dd>6.5</dd></div><div><dt>Speaking</dt><dd>5.5</dd></div></dl></div></div></section>
 
         <section class="section container skills-section" id="skills" aria-labelledby="skills-heading">
 <div class="section-head"><p class="section-kicker">04 — SKILLS &amp; EXPERTISE</p><h2 id="skills-heading">Skills &amp; <em>Expertise.</em></h2><p class="muted skills-intro">Skills developed through engineering projects, professional roles, and certified coursework in machine learning, robotics, Python, image processing, and wireless communications.</p></div>
-<div class="skills-grid"><article class="skill-card"><span class="skill-number" aria-hidden="true">01</span><h3>Hardware &amp; Embedded Systems</h3><p>Hardware bring-up, PCB design, debugging, and sensor integration for energy monitoring and embedded prototypes.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Hardware &amp; Embedded Systems skills"><li>PCB design</li><li>Hardware validation</li><li>STM32</li><li>ESP32 / ESP8266</li><li>Arduino</li><li>FPGA</li><li>I²C / UART / GPIO</li><li>Power management</li></ul></article>
-<article class="skill-card"><span class="skill-number" aria-hidden="true">02</span><h3>Programming &amp; Signal Processing</h3><p>Firmware, radar processing, and machine learning applied to experimental data and embedded systems.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Programming &amp; Signal Processing skills"><li>C / C++</li><li>Python</li><li>MATLAB</li><li>Verilog</li><li>FreeRTOS</li><li>OpenCV</li><li>NumPy / Pandas</li><li>Scikit-learn</li><li>LMS filtering</li><li>Cross-ambiguity function</li></ul></article>
-<article class="skill-card"><span class="skill-number" aria-hidden="true">03</span><h3>Engineering Tools &amp; Simulation</h3><p>Aircraft design, physics-based UAV simulation, and tools for embedded development and IoT monitoring.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Engineering Tools &amp; Simulation skills"><li>SolidWorks</li><li>XFLR5</li><li>ROS / ROS 2</li><li>Gazebo</li><li>ArduPilot SITL</li><li>Proteus</li><li>STM32CubeIDE / CubeMX</li><li>ESP-IDF / Keil</li><li>Node-RED</li></ul></article>
-<article class="skill-card"><span class="skill-number" aria-hidden="true">04</span><h3>UAV, Radar &amp; IoT Integration</h3><p>Flight-control integration, telemetry, dual-channel IQ acquisition, and networked monitoring.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="UAV, Radar &amp; IoT Integration skills"><li>Pixhawk / ArduPilot</li><li>Raspberry Pi</li><li>MAVLink / pymavlink</li><li>MAVROS</li><li>Mission Planner</li><li>QGroundControl</li><li>ADALM-Pluto / Pluto+</li><li>pyadi-iio</li><li>MQTT</li></ul></article><article class="skill-card"><span class="skill-number" aria-hidden="true">05</span><h3>Machine Learning &amp; Visual Perception</h3><p>Certified coursework in supervised learning and image processing, complemented by a Random Forest EEG-classification project and OpenCV-based UAV target detection.</p><p class="skills-label">Methods &amp; tools</p><ul class="skill-tags" aria-label="Machine learning and perception skills"><li>Supervised learning</li><li>Regression</li><li>Classification</li><li>Random Forest</li><li>Feature extraction</li><li>Model evaluation</li><li>Python / Scikit-learn</li><li>Image processing</li><li>OpenCV</li></ul><a class="skill-evidence" href="#certifications">Related training: Stanford Online · DeepLearning.AI · MathWorks ↗</a></article>
-<article class="skill-card"><span class="skill-number" aria-hidden="true">06</span><h3>Robotics &amp; Autonomous Systems</h3><p>Practical integration of onboard perception, mission state machines, waypoint navigation, flight-controller interfaces, and simulation. Coursework adds foundations in AI for autonomous vehicles, ROS 2, Python, and wireless communications.</p><p class="skills-label">Systems &amp; foundations</p><ul class="skill-tags" aria-label="Robotics and autonomous systems skills"><li>ROS / ROS 2</li><li>Gazebo / ArduPilot SITL</li><li>Mission state machines</li><li>Waypoint navigation</li><li>Flight-control integration</li><li>MAVLink / MAVROS</li><li>Onboard vision</li><li>Wireless communications</li></ul><a class="skill-evidence" href="#certifications">Related training: University of Michigan · Packt · Yonsei University ↗</a></article></div><aside class="autonomy-context" aria-labelledby="autonomy-context-heading"><p class="section-kicker">HOW THE SKILLS CONNECT</p><h3 id="autonomy-context-heading">From perception to action.</h3><p>My autonomous-systems work connects camera or sensor inputs, onboard processing, mission logic, navigation, flight-control interfaces, and embedded hardware, with simulation and field testing. My machine-learning experience adds supervised learning, feature extraction, and model evaluation to this foundation.</p><p class="autonomy-direction">Research direction: machine learning (ML) for perception and reinforcement learning (RL) for decision-making and control in aerial robotics.</p><a class="arrow-link" href="#research">Explore my research interests →</a></aside></section>
+<div class="skills-grid"><article class="skill-card"><span class="skill-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="18" height="18" rx="3"/><path d="M12 2v5m8-5v5m-8 18v5m8-5v5M2 12h5m-5 8h5m18-8h5m-5 8h5"/></svg></span><h3>Hardware &amp; Embedded Systems</h3><p>Hardware bring-up, PCB design, debugging, and sensor integration for energy monitoring and embedded prototypes.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Hardware &amp; Embedded Systems skills"><li>PCB design</li><li>Hardware validation</li><li>STM32</li><li>ESP32 / ESP8266</li><li>I²C / UART / GPIO</li><li>Power management</li></ul></article>
+<article class="skill-card"><span class="skill-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m11 8-8 8 8 8m10-16 8 8-8 8M18 4l-4 24"/></svg></span><h3>Programming &amp; Signal Processing</h3><p>Firmware, radar processing, and machine learning applied to experimental data and embedded systems.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Programming &amp; Signal Processing skills"><li>C / C++</li><li>Python</li><li>FreeRTOS</li><li>OpenCV</li><li>NumPy / Pandas</li><li>Scikit-learn</li><li>LMS filtering</li><li>Cross-ambiguity function</li></ul></article>
+<article class="skill-card"><span class="skill-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 25 10 9l7 9 5-14 7 21zM3 29h26"/></svg></span><h3>Engineering Tools &amp; Simulation</h3><p>Aircraft design, physics-based UAV simulation, and tools for embedded development and IoT monitoring.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Engineering Tools &amp; Simulation skills"><li>SolidWorks</li><li>XFLR5</li><li>ROS / ROS 2</li><li>Gazebo</li><li>ArduPilot SITL</li><li>Proteus</li><li>STM32CubeIDE</li><li>Node-RED</li></ul></article>
+<article class="skill-card"><span class="skill-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="4"/><path d="M9 9a10 10 0 0 0 0 14m14-14a10 10 0 0 1 0 14M5 5a16 16 0 0 0 0 22M27 5a16 16 0 0 1 0 22"/></svg></span><h3>UAV, Radar &amp; IoT Integration</h3><p>Flight-control integration, telemetry, dual-channel IQ acquisition, and networked monitoring.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="UAV, Radar &amp; IoT Integration skills"><li>Pixhawk / ArduPilot</li><li>Raspberry Pi</li><li>MAVLink / pymavlink</li><li>MAVROS</li><li>Mission Planner</li><li>ADALM-Pluto / Pluto+</li><li>pyadi-iio</li><li>MQTT</li></ul></article><article class="skill-card"><span class="skill-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="8" r="3"/><circle cx="25" cy="8" r="3"/><circle cx="16" cy="25" r="3"/><path d="m9 10 6 12m8-12-6 12M10 8h12"/></svg></span><h3>Machine Learning &amp; Visual Perception</h3><p>Certified coursework in supervised learning and image processing, complemented by a Random Forest EEG-classification project and OpenCV-based UAV target detection.</p><p class="skills-label">Methods &amp; tools</p><ul class="skill-tags" aria-label="Machine learning and perception skills"><li>Supervised learning</li><li>Regression</li><li>Classification</li><li>Random Forest</li><li>Feature extraction</li><li>Model evaluation</li><li>Python / Scikit-learn</li><li>Image processing</li><li>OpenCV</li></ul><a class="skill-evidence" href="#certifications">Related training: Stanford Online · DeepLearning.AI · MathWorks ↗</a></article>
+<article class="skill-card"><span class="skill-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="10" width="16" height="16" rx="4"/><path d="M16 4v6M3 15h5m16 0h5M12 17h1m6 0h1m-8 5h8"/><circle cx="16" cy="3" r="1"/></svg></span><h3>Robotics &amp; Autonomous Systems</h3><p>Practical integration of onboard perception, mission state machines, waypoint navigation, flight-controller interfaces, and simulation. Coursework adds foundations in AI for autonomous vehicles, ROS 2, Python, and wireless communications.</p><p class="skills-label">Systems &amp; foundations</p><ul class="skill-tags" aria-label="Robotics and autonomous systems skills"><li>ROS / ROS 2</li><li>Gazebo / ArduPilot SITL</li><li>Mission state machines</li><li>Waypoint navigation</li><li>Flight-control integration</li><li>MAVLink / MAVROS</li><li>Onboard vision</li><li>Wireless communications</li></ul><a class="skill-evidence" href="#certifications">Related training: University of Michigan · Packt · Yonsei University ↗</a></article></div><aside class="autonomy-context" aria-labelledby="autonomy-context-heading"><p class="section-kicker">HOW THE SKILLS CONNECT</p><h3 id="autonomy-context-heading">From perception to action.</h3><p>My autonomous-systems work connects camera or sensor inputs, onboard processing, mission logic, navigation, flight-control interfaces, and embedded hardware, with simulation and field testing. My machine-learning experience adds supervised learning, feature extraction, and model evaluation to this foundation.</p><p class="autonomy-direction">Research direction: machine learning (ML) for perception and reinforcement learning (RL) for decision-making and control in aerial robotics.</p><a class="arrow-link" href="#research">Explore my research interests →</a></aside></section>
 
         <section class="section projects-section" id="projects">
 
@@ -343,7 +285,7 @@
 
                         <p>As Team Captain and Safety Pilot, I led an eight-member team developing a vision-guided payload-delivery UAV for TEKNOFEST 2025. My work included airframe and release-mechanism design, Raspberry Pi–Pixhawk integration, OpenCV target detection, and autonomous flight testing.</p>
 
-                        <p><strong>The project received funding support from <a href="https://tubitak.gov.tr/en/institutional/about-us?page=28" target="_blank" rel="noopener noreferrer">TÜBİTAK</a> (the Scientific and Technological Research Council of Türkiye), Türkiye’s national agency supporting scientific research and technological development.</strong></p>
+                        <dl class="project-results"><div><dt>Flight trials</dt><dd>15+</dd></div><div><dt>Payload</dt><dd>&gt;600 g</dd></div><div><dt>Radial accuracy</dt><dd>&lt;0.4 m</dd></div></dl><p class="results-note">Reported prototype performance in the CV: delivery from 10 m altitude, with no safety incidents during the trials.</p><p><strong>The team received 35,000 TRY in participation funding from <a href="https://tubitak.gov.tr/en/institutional/about-us?page=28" target="_blank" rel="noopener noreferrer">TÜBİTAK</a> (the Scientific and Technological Research Council of Türkiye), Türkiye’s national agency supporting scientific research and technological development.</strong></p>
 
                         <div class="tag-row">
 
@@ -430,7 +372,7 @@
                                 Fixed-Wing Aircraft — DBFC
                             </h3>
 
-                            <p>As Team Captain of Team NIMBUS, I led design, manufacturing, and component sourcing for a fixed-wing aircraft. The work included XFLR5 aerodynamic analysis, NACA 2412 airfoil selection, CAD design, and 3D printing. The aircraft qualified for the competition flight round.</p>
+                            <p>As Team Captain of Team NIMBUS, I led design, manufacturing, and component sourcing for a fixed-wing aircraft. The work included XFLR5 aerodynamic analysis, NACA 2412 airfoil selection, CAD design, and 3D printing. The 1 m wingspan aircraft carried more than 400 g of payload and qualified for the competition flight round.</p>
 
                             <div class="tag-row">
 
@@ -454,8 +396,8 @@
                 </div>
 
             <div class="additional-projects"><h3 class="additional-heading">Further engineering projects</h3><p class="muted">Additional work in machine learning, embedded systems, robotics, and IoT.</p><div class="skills-grid"><article class="skill-card"><p class="section-kicker">Machine learning · Biomedical signals</p><h4>EEG-Based Eye State Classification</h4><p>Built a Python pipeline to classify open and closed eye states from multi-channel EEG data. Used filtering and Common Spatial Pattern feature extraction with a Random Forest classifier.</p><p>Reported 90% accuracy on a held-out test split.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Project technologies"><li>Python</li><li>CSP</li><li>Scikit-learn</li></ul></article>
-<article class="skill-card"><p class="section-kicker">Embedded systems · Distance measurement</p><h4>STM32 Proximity &amp; Collision Alerts</h4><p>Developed an STM32 prototype using an HC-SR04 ultrasonic sensor and input-capture timers for distance measurement. Integrated an OLED display, DFPlayer Mini, and buzzer for audio-visual proximity warnings.</p><p>Combined I²C and UART peripherals with C/C++ firmware.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Project technologies"><li>STM32</li><li>C / C++</li><li>I²C / UART</li></ul></article>
-<article class="skill-card"><p class="section-kicker">Mobile robotics · Mechanical design</p><h4>Line-Following Differential Drive Robot</h4><p>Designed a robot chassis in SolidWorks and programmed a NodeMCU (ESP8266) controller with an L298N motor driver. Used PWM and differential-drive kinematics for speed and steering control.</p><p>Built a functional prototype for indoor laboratory transport.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Project technologies"><li>ESP8266</li><li>SolidWorks</li><li>PWM</li></ul></article>
+<article class="skill-card"><p class="section-kicker">Embedded systems · Distance measurement</p><h4>STM32 Proximity &amp; Collision Alerts</h4><p>Developed an STM32 prototype using an HC-SR04 ultrasonic sensor and input-capture timers for distance measurement. Integrated an OLED display, DFPlayer Mini, and buzzer for audio-visual proximity warnings.</p><p>Combined I²C and UART peripherals with C/C++ firmware; measured distances from 2 to 400 cm in prototype testing.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Project technologies"><li>STM32</li><li>C / C++</li><li>I²C / UART</li></ul></article>
+<article class="skill-card"><p class="section-kicker">Mobile robotics · Mechanical design</p><h4>Line-Following Differential Drive Robot</h4><p>Designed a robot chassis in SolidWorks and programmed a NodeMCU (ESP8266) controller with an L298N motor driver. Used PWM and differential-drive kinematics for speed and steering control.</p><p>Built a functional 3S Li-ion-powered prototype for indoor laboratory transport.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Project technologies"><li>ESP8266</li><li>SolidWorks</li><li>PWM</li></ul></article>
 <article class="skill-card"><p class="section-kicker">IoT · Embedded automation</p><h4>IoT Water Tank Management</h4><p>Developed an ESP32-based system for liquid-level measurement and threshold-based pump control using an ultrasonic sensor and relay. Added MQTT telemetry and a Node-RED monitoring dashboard.</p><p>Integrated water-level monitoring, pump control, and Wi-Fi reporting.</p><p class="skills-label">Skills &amp; tools</p><ul class="skill-tags" aria-label="Project technologies"><li>ESP32</li><li>MQTT</li><li>Node-RED</li></ul></article></div></div>
 </div>
 </section>
@@ -472,9 +414,9 @@
 
             </div>
 
-            <div class="timeline"><article class="timeline-item"><div class="timeline-number">01</div><div class="timeline-body"><p class="eyebrow">Aug 2026 – Present · Faisalabad</p><h3>Embedded Design Engineer</h3><p class="role">Embinx</p><p class="muted">Work on hardware bring-up, debugging, and validation for energy-metering and monitoring applications. Responsibilities include PCB design, component selection, schematic development, and embedded hardware integration.</p><p class="muted">Current work includes BQ25798 battery-charging ICs, AC/DC power modules, and IoT-enabled energy monitoring.</p></div></article>
+            <div class="timeline"><article class="timeline-item"><div class="timeline-number">01</div><div class="timeline-body"><p class="eyebrow">Aug 2026 – Present · Faisalabad</p><h3>Embedded Design Engineer</h3><p class="role">Embinx</p><p class="muted">Work on hardware bring-up, debugging, and validation for energy-metering and monitoring applications. Responsibilities include PCB design, component selection, schematic development, and embedded hardware integration.</p><p class="muted">Current work includes BQ25798 battery-charging ICs, AS15 5DBxx AC/DC modules, and integration of power-management, sensor, and communications subsystems.</p></div></article>
 <article class="timeline-item"><div class="timeline-number">02</div><div class="timeline-body"><p class="eyebrow">Jul – Aug 2025 · Islamabad</p><h3>Autonomous Systems Intern</h3><p class="role">Avionics Solution</p><p class="muted">Developed a physics-based UAV simulation with ROS, Gazebo, and ArduPilot SITL. Integrated telemetry through MAVROS, UDP, and MAVLink.</p><p class="muted">Implemented Python/C++ state-machine logic for GPS checks, mode transitions, arming, takeoff, and figure-eight waypoint navigation using an F450 model.</p></div></article>
-<article class="timeline-item"><div class="timeline-number">03</div><div class="timeline-body"><p class="eyebrow">Jul – Aug 2024 · Faisalabad</p><h3>Embedded Systems &amp; IoT Research Intern</h3><p class="role">EPTECK</p><p class="muted">Investigated sensor-based theft detection for rural solar panels and transformers. Compared sensor approaches and programmed ESP32 firmware in C/C++ with FreeRTOS for monitoring.</p><p class="muted">Interfaced an HC-SR501 PIR sensor, explored movement classification, and compared Proteus simulations with physical testing.</p></div></article>
+<article class="timeline-item"><div class="timeline-number">03</div><div class="timeline-body"><p class="eyebrow">Jul – Aug 2024 · Faisalabad</p><h3>Embedded Systems &amp; IoT Research Intern</h3><p class="role">EPTECK</p><p class="muted">Investigated sensor-based theft detection for rural solar panels and transformers. Compared more than ten sensor technologies and programmed ESP32 firmware in C/C++ with FreeRTOS for monitoring.</p><p class="muted">Interfaced an HC-SR501 PIR sensor, explored movement classification, and compared Proteus simulations with physical testing.</p></div></article>
 
                 <article class="timeline-item">
 
@@ -569,7 +511,7 @@
                         Head — Robotics & Automation Chapter
                     </p>
 
-                    <p class="muted">Led the IEEE Robotics and Automation Chapter at my university, coordinating technical activities and student participation.</p>
+                    <p class="muted">Managed and conducted an STM32 programming workshop for more than 20 students using STM32CubeIDE, alongside robotics and automation chapter activities.</p>
 
                 </div>
 
@@ -592,10 +534,10 @@
                     </h3>
 
                     <p class="engagement-role">
-                        Welfare Society
+                        Documentation Head · Executive Committee
                     </p>
 
-                    <p class="muted">Participated in welfare and community-service activities as a member of Muaawin.</p>
+                    <p class="muted">Served as Documentation Head on the Executive Committee from September 2022 to August 2023. Led a three-member team managing archives, technical documentation, and project reports, and supported orphanage outreach and winter relief drives.</p>
 
                 </div>
 
@@ -635,14 +577,14 @@
 
        
 
-        <section class="research-banner" id="research">
+        <section class="section publications-section" id="publications" aria-labelledby="publications-heading"><div class="container"><div class="section-head"><p class="section-kicker">08 — RESEARCH OUTPUT</p><h2 id="publications-heading">Research &amp; <em>Publications.</em></h2><p class="muted">Work in integrated sensing and communications, radar signal processing, and autonomous aerial systems.</p></div><div class="research-output-grid"><article class="research-output"><span class="status-pill">Submitted manuscript</span><p class="output-type">OFDM · INTEGRATED SENSING &amp; COMMUNICATIONS</p><h3>Exact Delay EFIM and Cutting Plane Peak Sidelobe Control for OFDM ISAC Power Allocation</h3><p class="authors">Muhammad Jazib, Ahmed Mustafa, Ayesha Mohsin, and Sufyan Bin Shahid</p><p>Conference manuscript submitted to the IEEE International Conference on Communications (ICC 2026).</p><p class="output-status-note">Submission status as listed in the CV.</p></article><article class="research-output"><span class="status-pill report-pill">Technical research report</span><p class="output-type">TEKNOFEST 2025 · TÜRKİYE</p><h3>UAV Navigation &amp; Autonomous Systems Research Report</h3><p>Documents ArduPilot/Mission Planner mission planning, MAVLink communication between Raspberry Pi and Pixhawk, and vision-guided payload delivery.</p><ul class="skill-tags"><li>Mission planning</li><li>MAVLink</li><li>Computer vision</li></ul><a class="output-link" href="https://drive.google.com/file/d/1ZwGNcRGdFdpGLGJaGZyP11_Ro_cZq0FN/view" target="_blank" rel="noopener noreferrer">Read research report <span aria-hidden="true">↗</span></a></article></div></div></section><section class="research-banner" id="research">
 
             <div class="container research-grid">
 
                 <div>
 
                     <p class="section-kicker">
-                        08 — RESEARCH INTERESTS
+                        09 — RESEARCH INTERESTS
                     </p>
 
                     <h2>
@@ -683,7 +625,7 @@
         <section class="section certifications-section" id="certifications" aria-labelledby="certifications-heading">
             <div class="container">
                 <div class="section-head">
-                    <p class="section-kicker">09 — CONTINUING EDUCATION</p>
+                    <p class="section-kicker">10 — CONTINUING EDUCATION</p>
                     <h2 id="certifications-heading">Certifications.</h2>
                     <p class="certifications-intro">Certified coursework in supervised machine learning, AI for autonomous vehicles and robotics, ROS 2, Python, wireless communications, and image processing. These courses complement the practical skills demonstrated in my projects.</p>
                 </div>
@@ -734,14 +676,14 @@
             </div>
         </section>
 
-        <section class="section container contact-section">
+        <section class="section container contact-section" id="cv">
 
             <div class="contact-box">
 
                 <div>
 
                     <p class="section-kicker">
-                        10 — NEXT CHAPTER
+                        11 — NEXT CHAPTER
                     </p>
 
                     <h2>
@@ -773,7 +715,7 @@
 
             </div>
 
-        </section>
+        <div class="cv-download-panel"><div class="document-symbol" aria-hidden="true"><svg viewBox="0 0 48 56" fill="none"><path d="M9 2h20l10 10v42H9zM29 2v12h10M16 25h16M16 33h16M16 41h10" stroke="currentColor" stroke-width="2"/></svg></div><div><p class="section-kicker">CURRICULUM VITAE</p><h3>My experience, in one document.</h3><p>Education, research, engineering projects, employment, and certifications.</p><div class="cv-actions"><a class="btn btn-dark" href="assets/Ahmed-Mustafa-CV.pdf" download>Download CV · PDF ↓</a><a href="assets/Ahmed-Mustafa-CV.pdf" target="_blank" rel="noopener noreferrer">View CV ↗</a></div></div></div><div class="contact-links"><a href="mailto:ahmed.mustafa9053@gmail.com">ahmed.mustafa9053@gmail.com ↗</a><a href="https://www.linkedin.com/in/ahmedmustafa12" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></section>
 
     </main>
 
