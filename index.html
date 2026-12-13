@@ -16,6 +16,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="presentation.css">
     <link rel="stylesheet" href="refinements.css">
+    <link rel="stylesheet" href="motion.css">
 </head>
 
 <body class="portfolio-home">
@@ -86,6 +87,7 @@
 
                 </div>
 
+                <button class="motion-toggle" type="button" aria-pressed="false" hidden>Pause graphics</button>
                 <div class="hero-meta">
                     <span>Embedded Design Engineer · Embinx</span>
                     <span>BS Electrical Engineering · PIEAS, 2026</span>
@@ -94,7 +96,7 @@
 
             </div>
 
-            <div class="hero-visual"><img class="engineering-orbit" src="assets/engineering-orbit.svg" alt="" aria-hidden="true">
+            <div class="hero-visual"><img class="engineering-orbit" src="assets/engineering-orbit.svg" alt="" aria-hidden="true"><svg class="circuit-motion motion-region" viewBox="0 0 600 600" fill="none" aria-hidden="true" focusable="false"><g class="circuit-traces"><path d="M40 210H110V135H205V75H300"/><path d="M560 390H490V465H400V525H300"/><path d="M65 360H125L170 315H220"/><path d="M535 235H475L430 280H380"/></g><g class="circuit-signals"><path pathLength="100" d="M40 210H110V135H205V75H300"/><path pathLength="100" d="M560 390H490V465H400V525H300"/><path pathLength="100" d="M65 360H125L170 315H220"/><path pathLength="100" d="M535 235H475L430 280H380"/></g><g class="circuit-nodes"><circle cx="40" cy="210" r="5"/><circle cx="560" cy="390" r="5"/><circle cx="220" cy="315" r="5"/><circle cx="380" cy="280" r="5"/></g></svg>
 
                 <div class="hero-frame">
 
@@ -293,7 +295,7 @@
                         <p class="project-role">My role · Team Captain &amp; Safety Pilot</p>
 <p>Our challenge was to build a UAV that could navigate a mission, identify a ground target, and deliver a payload. I led Team MACH-X and worked across mechanical design, onboard vision, flight-controller communication, and flight testing.</p>
 <div class="contribution-details"><h4>What I worked on</h4><ul><li>Designed the airframe and servo-driven release mechanism in SolidWorks.</li><li>Integrated Raspberry Pi and Pixhawk using pymavlink for mission commands and fail-safe logic.</li><li>Implemented OpenCV target detection using HSV segmentation, filtering, and contour-centroid estimation.</li><li>Coordinated system integration and flight trials as Team Captain and Safety Pilot.</li></ul></div>
-<div class="system-story" aria-labelledby="uav-workflow"><p class="section-kicker">INSIDE THE SYSTEM</p><h4 id="uav-workflow">From a camera frame to payload delivery</h4><ol class="system-steps"><li><span>01 · PERCEPTION</span><h5>Find the target</h5><p>Camera + OpenCV processing on Raspberry Pi</p></li><li><span>02 · MISSION LOGIC</span><h5>Coordinate the mission</h5><p>Python scripts + MAVLink communication</p></li><li><span>03 · FLIGHT CONTROL</span><h5>Navigate the UAV</h5><p>Pixhawk + ArduPilot flight controller</p></li><li><span>04 · ACTUATION</span><h5>Release the payload</h5><p>Servo-driven delivery mechanism</p></li></ol><p class="system-note">System overview of the project implementation. ML-based perception and RL-based control are future research interests.</p></div>
+<div class="system-story motion-region" aria-labelledby="uav-workflow"><p class="section-kicker">INSIDE THE SYSTEM</p><h4 id="uav-workflow">From a camera frame to payload delivery</h4><p class="motion-caption">Illustrative signal flow</p><ol class="system-steps"><li><span>01 · PERCEPTION</span><h5>Find the target</h5><p>Camera + OpenCV processing on Raspberry Pi</p></li><li><span>02 · MISSION LOGIC</span><h5>Coordinate the mission</h5><p>Python scripts + MAVLink communication</p></li><li><span>03 · FLIGHT CONTROL</span><h5>Navigate the UAV</h5><p>Pixhawk + ArduPilot flight controller</p></li><li><span>04 · ACTUATION</span><h5>Release the payload</h5><p>Servo-driven delivery mechanism</p></li></ol><p class="system-note">System overview of the project implementation. ML-based perception and RL-based control are future research interests.</p></div>
 
                         <dl class="project-results"><div><dt>Flight trials</dt><dd>15+</dd></div><div><dt>Payload</dt><dd>&gt;600 g</dd></div><div><dt>Radial accuracy</dt><dd>&lt;0.4 m</dd></div></dl><p class="results-note">Reported prototype performance in the CV: delivery from 10 m altitude, with no safety incidents during the trials.</p><p><strong>The team received 35,000 TRY in participation funding from <a href="https://tubitak.gov.tr/en/institutional/about-us?page=28" target="_blank" rel="noopener noreferrer">TÜBİTAK</a> (the Scientific and Technological Research Council of Türkiye), Türkiye’s national agency supporting scientific research and technological development.</strong></p>
 
@@ -340,7 +342,7 @@
                                 Drone Detection Using Passive Radar
                             </h3>
 
-                            <p class="project-role">My role · Signal processing &amp; SDR implementation</p><p>Investigated drone detection through synchronized reference and surveillance signals, connecting SDR hardware with a Python processing pipeline.</p><div class="contribution-details"><h4>What I implemented</h4><ul><li>Dual-channel IQ acquisition using Pluto+ and pyadi-iio.</li><li>Adaptive LMS filtering for interference suppression.</li><li>Cross-ambiguity processing for range-Doppler estimation.</li></ul></div><dl class="evidence-results"><div><dt>Hardware experiment</dt><dd>UAV detected at 20 m</dd></div><div><dt>Simulation study</dt><dd>Target detected at 111 m</dd></div></dl><p class="results-note">Results reported in my CV. The experimental setup used a dedicated transmitter; the simulation result is separate from hardware performance.</p>
+                            <figure class="radar-demo motion-region" aria-labelledby="radar-caption"><div class="radar-screen" aria-hidden="true"><div class="radar-grid"></div><div class="radar-sweep"></div><span class="radar-target target-a"></span><span class="radar-target target-b"></span><span class="radar-target target-c"></span><span class="radar-center"></span></div><figcaption id="radar-caption"><span class="radar-label">SIGNAL PROCESSING</span><span class="radar-title">Detect. Estimate. Investigate.</span><span class="radar-description">An illustration of a radar scan—not live measurements or recorded project results.</span></figcaption></figure><p class="project-role">My role · Signal processing &amp; SDR implementation</p><p>Investigated drone detection through synchronized reference and surveillance signals, connecting SDR hardware with a Python processing pipeline.</p><div class="contribution-details"><h4>What I implemented</h4><ul><li>Dual-channel IQ acquisition using Pluto+ and pyadi-iio.</li><li>Adaptive LMS filtering for interference suppression.</li><li>Cross-ambiguity processing for range-Doppler estimation.</li></ul></div><dl class="evidence-results"><div><dt>Hardware experiment</dt><dd>UAV detected at 20 m</dd></div><div><dt>Simulation study</dt><dd>Target detected at 111 m</dd></div></dl><p class="results-note">Results reported in my CV. The experimental setup used a dedicated transmitter; the simulation result is separate from hardware performance.</p>
 
                             <div class="tag-row">
 
@@ -765,6 +767,7 @@
     </footer>
 
     <script src="script.js"></script>
+    <script src="motion.js"></script>
 
 </body>
 

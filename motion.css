@@ -1,0 +1,46 @@
+/* Engineering illustrations: lightweight, pausable and responsive. */
+.circuit-motion { position:absolute; inset:-7%; width:114%; height:114%; pointer-events:none; }
+.circuit-traces { stroke:#538c81; stroke-width:1.5; opacity:.35; }
+.circuit-signals { stroke:#a77b3c; stroke-width:3; stroke-linecap:round; }
+.circuit-signals path { stroke-dasharray:8 92; animation:circuit-flow 7s linear infinite; animation-play-state:paused; }
+.circuit-signals path:nth-child(2) { animation-delay:-3.5s; }
+.circuit-signals path:nth-child(3) { animation-delay:-1.7s; stroke:#287d70; }
+.circuit-signals path:nth-child(4) { animation-delay:-5s; stroke:#287d70; }
+.circuit-nodes { fill:#b5905b; stroke:#f3f8f5; stroke-width:2; }
+@keyframes circuit-flow { to { stroke-dashoffset:-100; } }
+.motion-toggle { display:inline-flex; align-items:center; min-height:44px; padding:8px 14px; margin:0 0 20px; border:1px solid #aec9c0; border-radius:6px; background:#f4f9f6; color:#205e53; font:inherit; font-size:12px; cursor:pointer; }
+.motion-toggle[hidden] { display:none; }
+.motion-toggle::before { content:'Ⅱ'; margin-right:9px; font-size:14px; }
+.motion-toggle[aria-pressed="true"]::before { content:'▷'; }
+.radar-demo { display:grid; grid-template-columns:150px minmax(0,1fr); gap:22px; align-items:center; padding:24px; margin:22px 0 28px; border:1px solid #315d68; border-radius:12px; background:radial-gradient(ellipse at 0 50%,#225659,#14384a 75%); color:#e4f4ed; }
+.radar-screen { position:relative; width:150px; aspect-ratio:1; border-radius:50%; overflow:hidden; border:1px solid #7caa9c; background:#102e3e; }
+.radar-grid { position:absolute; inset:0; border-radius:50%; background:repeating-radial-gradient(circle at center,transparent 0 23px,#8dc5b32b 24px 25px); }
+.radar-grid::before,.radar-grid::after { content:''; position:absolute; background:#8dc5b340; }
+.radar-grid::before { width:1px; height:100%; left:50%; }
+.radar-grid::after { height:1px; width:100%; top:50%; }
+.radar-sweep { position:absolute; inset:0; border-radius:50%; background:conic-gradient(from 0deg,transparent 0deg 270deg,#65bd9d08 280deg,#65bd9d70 357deg,#c4dfb4 360deg); animation:radar-turn 8s linear infinite; animation-play-state:paused; }
+@keyframes radar-turn { to { transform:rotate(360deg); } }
+.radar-target { position:absolute; width:6px; height:6px; border-radius:50%; background:#d9bb7c; box-shadow:0 0 0 5px #d9bb7c18; animation:target-echo 8s ease-out infinite; animation-play-state:paused; }
+.target-a { left:70%; top:28%; animation-delay:-1s; }
+.target-b { left:29%; top:65%; animation-delay:-5s; }
+.target-c { left:63%; top:74%; animation-delay:-3s; }
+@keyframes target-echo { 0%,100% { opacity:.3; } 12%,25% { opacity:1; } 65% { opacity:.35; } }
+.radar-center { position:absolute; width:5px; height:5px; background:#d6ece0; border-radius:50%; left:calc(50% - 2.5px); top:calc(50% - 2.5px); }
+.radar-demo figcaption { min-width:0; }
+.radar-label,.radar-title,.radar-description { display:block; }
+.radar-label { font-size:9px; letter-spacing:1.4px; color:#b6d5cb; }
+.radar-title { font-size:19px; line-height:1.4; margin:10px 0; }
+.radar-description { font-size:12px; line-height:1.7; color:#c4d8d7; }
+.portfolio-home .system-story .motion-caption { color:#b8d8cb; font-size:11px; margin:0 0 18px; }
+.system-steps li { position:relative; }
+.system-steps li::after { content:''; position:absolute; top:-4px; left:0; width:7px; height:7px; border-radius:50%; background:#e9cf91; box-shadow:0 0 8px #e9cf9155; opacity:.35; animation:signal-transfer 8s linear infinite; animation-play-state:paused; }
+.system-steps li:nth-child(2)::after { animation-delay:2s; }
+.system-steps li:nth-child(3)::after { animation-delay:4s; }
+.system-steps li:nth-child(4)::after { animation-delay:6s; }
+@keyframes signal-transfer { 0% { left:0; opacity:1; } 24% { left:calc(100% - 7px); opacity:1; } 25%,100% { left:calc(100% - 7px); opacity:.15; } }
+.motion-visible .circuit-signals path,.motion-visible .radar-sweep,.motion-visible .radar-target,.motion-visible .system-steps li::after { animation-play-state:running; }
+body.motion-paused .circuit-signals path,body.motion-paused .radar-sweep,body.motion-paused .radar-target,body.motion-paused .system-steps li::after { animation-play-state:paused; }
+@media (max-width:900px) { .circuit-motion { inset:0; width:100%; height:100%; } }
+@media (max-width:600px) { .radar-demo { grid-template-columns:1fr; justify-items:center; text-align:center; padding:22px 18px; } .radar-screen { width:min(170px,100%); } .system-steps li { padding-left:18px; border-top:0; border-left:2px solid #c6ae7b; } .system-steps li::after { top:0; left:-4px; animation-name:signal-transfer-down; } }
+@keyframes signal-transfer-down { 0% { top:0; opacity:1; } 24% { top:calc(100% - 7px); opacity:1; } 25%,100% { top:calc(100% - 7px); opacity:.15; } }
+@media (prefers-reduced-motion:reduce) { .circuit-signals path,.radar-sweep,.radar-target,.system-steps li::after { animation:none !important; } .radar-sweep { transform:rotate(35deg); } .radar-target { opacity:1; } }
